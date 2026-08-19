@@ -20,7 +20,7 @@
 | :--- | :--- |
 | **Язык** | Python 3.10+ |
 | **HTTP-запросы** | `requests` |
-| **База данных** | SQLite, `psycopg2-binary` |
+| **База данных** | SQLite, (встроенная) |
 | **Тестирование** | `pytest`, `pytest-cov` |
 | **Качество кода** | `flake8`, `isort` |
 | **Управление зависимостями** | `requirements.txt` / `pyproject.toml` |
