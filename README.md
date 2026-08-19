@@ -1,5 +1,8 @@
 # 🛩️ Курсовая работа №3: ETL-пайплайн для мониторинга самолётов (OpenSky API)
 
+[![Run tests](https://github.com/DenWhite77/course_work_3_opensky_etl/actions/workflows/ci.yml/badge.svg)](https://github.com/DenWhite77/course_work_3_opensky_etl/actions/workflows/ci.yml)
+
+
 ## 📌 Описание проекта
 Данный проект представляет собой ETL-систему, которая:
 1. Получает данные о текущем воздушном движении через **OpenSky API**.
