@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "course_work_3_opensky_etl"
+version = "1.0.0"
+description = "ETL-пайплайн для мониторинга самолётов с использованием OpenSky API"
+readme = "README.md"
+authors = [
+    {name = "Денис Белов", email = "DenisAlexWhite1977@gmail.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "psycopg2-binary>=2.9.9",
+    "python-dotenv>=1.0.0",
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "flake8>=7.0.0",
+    "isort>=5.12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "flake8",
+    "isort",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-v --cov=src --cov-report=term-missing"
+testpaths = [
+    "tests",
+]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+include_trailing_comma = true
+force_grid_wrap = 0
+use_parentheses = true
+ensure_newline_before_comments = true
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]
+exclude = ["venv", ".venv", "__pycache__", ".git"]

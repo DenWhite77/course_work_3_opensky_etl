@@ -1,0 +1,20 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Отчеты о покрытии и кэш тестов
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Логи и временные файлы
+*.log
+*.tmp
